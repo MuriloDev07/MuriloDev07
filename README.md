@@ -2,7 +2,7 @@
 
 🎓 **Estudante de Ciência da Computação (UEPB) | 💻 Desenvolvedor Back-end**
 
-Sou apaixonado por resolver problemas lógicos e construir soluções de software estruturadas e eficientes. Atualmente no 2º período de Computação, tenho focado meus estudos e projetos pessoais no ecossistema **Python** e **C**, com ênfase em **arquitetura de APIs REST**, desenvolvimento em ambiente **Linux (Fedora)**, automação, **esteiras de CI/CD (GitHub Actions)**, **conteinerização (Docker)**, **bancos de dados relacionais (PostgreSQL)** e boas práticas de engenharia (como testes automatizados, **Application Factory** e modularização de código). 🧠⚡
+Sou apaixonado por resolver problemas lógicos e construir soluções de software estruturadas, eficientes e escaláveis. Atualmente no 2º período de Computação na UEPB, tenho focado meus estudos e projetos pessoais no ecossistema **Python** e **C**, com ênfase em **arquitetura de APIs REST**, desenvolvimento em ambiente **Linux (Fedora)**, otimização de leitura de dados com **Redis (Cache-Aside)**, observabilidade, documentação **OpenAPI/Swagger**, **esteiras de CI/CD (GitHub Actions)**, **conteinerização (Docker)**, **bancos de dados relacionais (PostgreSQL)** e boas práticas de engenharia (testes integrados via Pytest, **Application Factory** e modularização da arquitetura). 🧠⚡
 
 🎯 Estou ativamente em busca de uma oportunidade de **estágio em desenvolvimento de software**, bem como engajamento em **projetos na universidade**, onde eu possa gerar impacto prático, aplicar meus conhecimentos em arquitetura de dados e evoluir tecnicamente junto a equipes experientes! 🚀
 
@@ -11,20 +11,20 @@ Sou apaixonado por resolver problemas lógicos e construir soluções de softwar
 | Linguagens & Frameworks / Bancos de Dados | Infraestrutura, DevOps & Versionamento |
 | :---: | :---: |
 | **Linguagens & Frameworks**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,c,flask&theme=light" alt="Linguagens e Frameworks" /></a> | **Infraestrutura & DevOps**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,bash&theme=light" alt="Infraestrutura e DevOps" /></a> |
-| **Bancos de Dados**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=light" alt="Bancos de Dados" /></a> | **Ferramentas & Versionamento**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Ferramentas e Versionamento" /></a> |
+| **Bancos de Dados & Cache**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,redis,sqlite&theme=light" alt="Bancos de Dados e Cache" /></a> | **Ferramentas & Versionamento**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Ferramentas e Versionamento" /></a> |
 
-> 💡 **Foco principal:** Conhecimentos sólidos em POO, Estruturas de Dados, modelagem relacional (PostgreSQL), conteinerização (Docker), testes automatizados e manipulação de arquivos.
+> 💡 **Foco principal:** Arquitetura de APIs RESTful, Cache-Aside (Redis), Observabilidade (Logs ISO 8601), Documentação OpenAPI (Swagger), POO, Estruturas de Dados, modelagem relacional (PostgreSQL), Docker, CI/CD e testes automatizados (Pytest).
 
 ### 🚀 Projetos em Destaque
 
-*   🏪 **[Sistema Lan House - API REST](https://github.com/MuriloDev07/Projeto-Sistema-LanHouse)**
-    API desenvolvida do zero para gerenciar o estoque de um negócio físico real (v2.8.0). Refatorada para o padrão **Application Factory** com esteira automatizada de **CI/CD via GitHub Actions**, o projeto garante rigorosa separação de preocupações (SoC) entre produção e testes. Construída com Flask, SQLAlchemy e **PostgreSQL**, inclui autenticação segura (JWT) com injeção de *claims* de autorização, controle de acesso baseado em papéis (**RBAC**) via decorador customizado `@admin_required` e validação tipada (Marshmallow). A confiabilidade e a qualidade são asseguradas por uma suíte isolada de testes automatizados no Pytest (100% de cobertura), com todo o ecossistema orquestrado e protegido por *healthchecks* no **Docker Compose**.
+*   🏪 **[Sistema Lan House - API REST (v3.0.0)](https://github.com/MuriloDev07/Projeto-Sistema-LanHouse)**
+    API corporativa conteinerizada criada para gerenciar o estoque de um negócio físico real (*Taciana Variedades*). Refatorada no padrão **Application Factory** com arquitetura em camada `app/core/`, o projeto utiliza **PostgreSQL** para persistência e **Redis 8.1.0** como camada NoSQL em memória no padrão **Cache-Aside**, reduzindo a latência média de leitura em **48.2%** (validado via ApacheBench). Conta com matriz **RBAC** baseada em claims JWT HTTP-Only, sanitização via Marshmallow, observabilidade com **logs estruturados em ISO 8601**, documentação interativa **OpenAPI/Swagger UI** (Flasgger) e **100% de cobertura de testes de integração** no Pytest isolados com `flushdb()`. O ecossistema completo é orquestrado via **Docker Compose** com *healthchecks* nativos e esteira de **CI/CD no GitHub Actions**.
 
 *   🖥️ **[Sistema de Cadastro de Alunos - CLI em C](https://github.com/MuriloDev07/Sistema-de-Cadastro-de-Alunos)**
-    Aplicação de linha de comandos (CLI) desenvolvida integralmente em C para gestão acadêmica. O projeto foca em arquitetura modularizada (separação de lógica de negócios, interfaces e manipulação de arquivos `.txt` para persistência de dados) e utiliza **Make** para automação da compilação em ambiente Linux. O sistema agora é conteinerizado com **Docker**, garantindo um ambiente perfeitamente isolado para compilação e execução.
+    Aplicação de linha de comandos (CLI) desenvolvida integralmente em C para gestão acadêmica. O projeto foca em arquitetura modularizada (separação de lógica de negócios, interfaces e manipulação de arquivos `.txt` para persistência de dados) e utiliza **Make** para automação da compilação em ambiente Linux. O sistema é conteinerizado com **Docker**, garantindo um ambiente isolado para compilação e execução.
 
 *   🩺 **[Verificador de Receitas Médicas com OCR](https://github.com/bcord1/projeto_algoritmos)**
-    Sistema acadêmico em equipe para automatizar a leitura de receitas. Atuei diretamente no back-end arquitetando a lógica de validação de credenciais médicas (CRM/UF). Cruzei dados extraídos por Visão Computacional (OpenCV e Tesseract) com um banco relacional, implementando tratativas robustas para lidar com artefatos e falhas de leitura do OCR.
+    Sistema acadêmico em equipe para automatizar a leitura de receitas médicas. Atuei no back-end arquitetando a lógica de validação de credenciais (CRM/UF), cruzando dados extraídos por Visão Computacional (OpenCV e Tesseract) com um banco relacional SQLite e implementando tratativas robustas para artefatos e falhas de leitura do OCR.
 
 ### 📫 Como me encontrar
 
@@ -57,7 +57,7 @@ Sou apaixonado por resolver problemas lógicos e construir soluções de softwar
 
 🎓 **Computer Science Student (UEPB) | 💻 Back-end Developer**
 
-I am passionate about solving logical problems and building structured, efficient software solutions. Currently in my 2nd period of Computer Science, I have focused my studies and personal projects on the **Python** and **C** ecosystems, with an emphasis on **REST API architecture**, development in a **Linux (Fedora)** environment, automation, **CI/CD pipelines (GitHub Actions)**, **containerization (Docker)**, **relational databases (PostgreSQL)**, and software engineering best practices (such as automated testing, **Application Factory**, and modular code design). 🧠⚡
+I am passionate about solving logical problems and building structured, efficient, and scalable software solutions. Currently in my 2nd semester of Computer Science at UEPB, I focus my studies and personal projects on the **Python** and **C** ecosystems, with an emphasis on **REST API architecture**, development in a **Linux (Fedora)** environment, data read-side caching optimization with **Redis (Cache-Aside)**, observability, **OpenAPI/Swagger** documentation, **CI/CD pipelines (GitHub Actions)**, **containerization (Docker)**, **relational databases (PostgreSQL)**, and software engineering best practices (integrated testing via Pytest, **Application Factory**, and modular architecture). 🧠⚡
 
 🎯 I am actively looking for a **software development internship**, as well as involvement in **university projects**, where I can make a practical impact, apply my knowledge in data architecture, and grow technically alongside experienced teams! 🚀
 
@@ -66,20 +66,20 @@ I am passionate about solving logical problems and building structured, efficien
 | Languages & Frameworks / Databases | Infrastructure, DevOps & Version Control |
 | :---: | :---: |
 | **Languages & Frameworks**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,c,flask&theme=light" alt="Languages and Frameworks" /></a> | **Infrastructure & DevOps**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,bash&theme=light" alt="Infrastructure and DevOps" /></a> |
-| **Databases**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=light" alt="Databases" /></a> | **Tools & Version Control**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Tools and Version Control" /></a> |
+| **Databases & Caching**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,redis,sqlite&theme=light" alt="Databases and Caching" /></a> | **Tools & Version Control**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Tools and Version Control" /></a> |
 
-> 💡 **Main focus:** Solid knowledge in OOP, Data Structures, relational modeling (PostgreSQL), containerization (Docker), automated testing, and file manipulation.
+> 💡 **Main focus:** RESTful API Architecture, Cache-Aside (Redis), Observability (ISO 8601 Logs), OpenAPI Documentation (Swagger), OOP, Data Structures, relational modeling (PostgreSQL), Docker, CI/CD, and automated testing (Pytest).
 
 ### 🚀 Featured Projects
 
-*   🏪 **[Lan House System - REST API](https://github.com/MuriloDev07/Projeto-Sistema-LanHouse)**
-    An API built from scratch to manage the inventory of a real physical business (v2.8.0). Refactored to the **Application Factory** pattern featuring an automated **CI/CD pipeline via GitHub Actions**, ensuring strict Separation of Concerns (SoC) between production and testing environments. Built with Flask, SQLAlchemy, and **PostgreSQL**, the system features secure authentication (JWT) with authorization claims, Role-Based Access Control (**RBAC**) via a custom `@admin_required` decorator, and typed data validation (Marshmallow). Reliability and quality are ensured by an isolated automated test suite using Pytest (100% coverage), with the entire ecosystem orchestrated and protected by healthchecks in **Docker Compose**.
+*   🏪 **[Lan House System - REST API (v3.0.0)](https://github.com/MuriloDev07/Projeto-Sistema-LanHouse)**
+    Containerized enterprise API built to manage the inventory of a real physical business (*Taciana Variedades*). Refactored using the **Application Factory** pattern with an `app/core/` layer, the project utilizes **PostgreSQL** for persistence and **Redis 8.1.0** as an in-memory NoSQL caching layer following the **Cache-Aside** pattern, reducing average read latency by **48.2%** (empirically benchmarked via ApacheBench). It features a **RBAC** matrix based on HTTP-Only JWT claims, Marshmallow schema validation, observability with **structured ISO 8601 logging**, interactive **OpenAPI/Swagger UI** documentation (Flasgger), and **100% test coverage** for integrated Pytest suites isolated with `flushdb()`. The full ecosystem is orchestrated via **Docker Compose** with native healthchecks and an automated **CI/CD pipeline on GitHub Actions**.
 
 *   🖥️ **[Student Registration System - CLI](https://github.com/MuriloDev07/Sistema-de-Cadastro-de-Alunos)**
-    A Command-Line Interface (CLI) application built entirely in C for academic management. The project focuses on a modularized architecture (separating business logic, interfaces, and `.txt` file manipulation for data persistence) and utilizes **Make** for build automation in a Linux environment. The system is now containerized using **Docker**, ensuring a perfectly isolated environment for compilation and execution.
+    A Command-Line Interface (CLI) application built entirely in C for academic management. The project focuses on a modularized architecture (separating business logic, interfaces, and `.txt` file persistence) and utilizes **Make** for build automation in a Linux environment. The system is containerized using **Docker**, ensuring an isolated build and execution environment.
 
 *   🩺 **[OCR Medical Prescription Verifier](https://github.com/bcord1/projeto_algoritmos)**
-    A team-based academic project to automate the reading of medical prescriptions. I worked directly on the back-end, architecting the validation logic for medical credentials. I cross-referenced data extracted via Computer Vision (OpenCV and Tesseract) with a relational database, implementing robust exception handling for OCR artifacts and read failures.
+    A team-based academic project to automate the reading of medical prescriptions. I worked on the back-end architecting the credential validation logic (CRM/UF), cross-referencing data extracted via Computer Vision (OpenCV and Tesseract) with a relational SQLite database, and implementing robust exception handling for OCR artifacts and read failures.
 
 ### 📫 How to reach me
 
