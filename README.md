@@ -2,7 +2,7 @@
 
 🎓 **Estudante de Ciência da Computação (UEPB) | 💻 Desenvolvedor Back-end**
 
-Sou apaixonado por resolver problemas lógicos e construir soluções de software estruturadas, eficientes e escaláveis. Atualmente no 2º período de Computação na UEPB, tenho focado meus estudos e projetos pessoais no ecossistema **Python** e **C**, com ênfase em **arquitetura de APIs REST**, desenvolvimento em ambiente **Linux (Fedora)**, otimização de leitura de dados com **Redis (Cache-Aside)**, observabilidade, documentação **OpenAPI/Swagger**, **esteiras de CI/CD (GitHub Actions)**, **conteinerização (Docker)**, **bancos de dados relacionais (PostgreSQL)** e boas práticas de engenharia (testes integrados via Pytest, **Application Factory** e modularização da arquitetura). 🧠⚡
+Sou apaixonado por resolver problemas lógicos e construir soluções de software estruturadas, eficientes e escaláveis. Atualmente no 2º período de Computação na UEPB, tenho focado meus estudos e projetos pessoais no ecossistema **Python** e **C** (além de integrações com **Java/Spring Boot**), com ênfase em **arquitetura de APIs REST e microsserviços**, desenvolvimento em ambiente **Linux (Fedora)**, otimização de leitura de dados com **Redis (Cache-Aside)**, observabilidade, documentação **OpenAPI/Swagger**, **esteiras de CI/CD (GitHub Actions)**, **conteinerização (Docker)**, **bancos de dados relacionais (PostgreSQL)** e boas práticas de engenharia (testes integrados via Pytest, **Application Factory** e modularização da arquitetura). 🧠⚡
 
 🎯 Estou ativamente em busca de uma oportunidade de **estágio em desenvolvimento de software**, bem como engajamento em **projetos na universidade**, onde eu possa gerar impacto prático, aplicar meus conhecimentos em arquitetura de dados e evoluir tecnicamente junto a equipes experientes! 🚀
 
@@ -10,12 +10,15 @@ Sou apaixonado por resolver problemas lógicos e construir soluções de softwar
 
 | Linguagens & Frameworks / Bancos de Dados | Infraestrutura, DevOps & Versionamento |
 | :---: | :---: |
-| **Linguagens & Frameworks**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,c,flask&theme=light" alt="Linguagens e Frameworks" /></a> | **Infraestrutura & DevOps**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,bash&theme=light" alt="Infraestrutura e DevOps" /></a> |
+| **Linguagens & Frameworks**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,c,flask&theme=light" alt="Linguagens e Frameworks" /> | **Infraestrutura & DevOps**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,bash&theme=light" alt="Infraestrutura e DevOps" /></a> |
 | **Bancos de Dados & Cache**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,redis,sqlite&theme=light" alt="Bancos de Dados e Cache" /></a> | **Ferramentas & Versionamento**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Ferramentas e Versionamento" /></a> |
 
-> 💡 **Foco principal:** Arquitetura de APIs RESTful, Cache-Aside (Redis), Observabilidade (Logs ISO 8601), Documentação OpenAPI (Swagger), POO, Estruturas de Dados, modelagem relacional (PostgreSQL), Docker, CI/CD e testes automatizados (Pytest).
+> 💡 **Foco principal:** Arquitetura de APIs RESTful e Microsserviços, Cache-Aside (Redis), Observabilidade (Logs ISO 8601), Documentação OpenAPI (Swagger), POO, Estruturas de Dados, modelagem relacional (PostgreSQL), Docker, CI/CD e testes automatizados (Pytest).
 
 ### 🚀 Projetos em Destaque
+
+*   🚀 **[Rapadura Cósmica - Plataforma de Telemetria Espacial (NASA Space Apps 2026)](https://github.com/rapadura-cosmica-nasa/rapadura-cosmica-platform)**
+    Plataforma distribuída de monitoramento biométrico e suporte à decisão clínica para astronautas, desenvolvida no **NASA Space Apps Challenge 2026**. Atuei como **Team Owner** e líder técnico responsável pela arquitetura multi-serviços, integração end-to-end, sincronização temporal no padrão aeroespacial **UTC** e orquestração da infraestrutura via **Git Submodules**, **Docker Compose** e **Makefile**. O ecossistema integra um gateway REST em **Java 21 (Spring Boot / H2 JPA)**, um motor analítico de regras clínicas em **Python 3.12 (Flask)** fundamentado em pesquisas da NASA (HRP) e da CSA, e um dashboard de controle em tempo real.
 
 *   🏪 **[Sistema Lan House - API REST (v3.0.0)](https://github.com/MuriloDev07/Projeto-Sistema-LanHouse)**
     API corporativa conteinerizada criada para gerenciar o estoque de um negócio físico real (*Taciana Variedades*). Refatorada no padrão **Application Factory** com arquitetura em camada `app/core/`, o projeto utiliza **PostgreSQL** para persistência e **Redis 8.1.0** como camada NoSQL em memória no padrão **Cache-Aside**, reduzindo a latência média de leitura em **48.2%** (validado via ApacheBench). Conta com matriz **RBAC** baseada em claims JWT HTTP-Only, sanitização via Marshmallow, observabilidade com **logs estruturados em ISO 8601**, documentação interativa **OpenAPI/Swagger UI** (Flasgger) e **100% de cobertura de testes de integração** no Pytest isolados com `flushdb()`. O ecossistema completo é orquestrado via **Docker Compose** com *healthchecks* nativos e esteira de **CI/CD no GitHub Actions**.
@@ -57,7 +60,7 @@ Sou apaixonado por resolver problemas lógicos e construir soluções de softwar
 
 🎓 **Computer Science Student (UEPB) | 💻 Back-end Developer**
 
-I am passionate about solving logical problems and building structured, efficient, and scalable software solutions. Currently in my 2nd semester of Computer Science at UEPB, I focus my studies and personal projects on the **Python** and **C** ecosystems, with an emphasis on **REST API architecture**, development in a **Linux (Fedora)** environment, data read-side caching optimization with **Redis (Cache-Aside)**, observability, **OpenAPI/Swagger** documentation, **CI/CD pipelines (GitHub Actions)**, **containerization (Docker)**, **relational databases (PostgreSQL)**, and software engineering best practices (integrated testing via Pytest, **Application Factory**, and modular architecture). 🧠⚡
+I am passionate about solving logical problems and building structured, efficient, and scalable software solutions. Currently in my 2nd semester of Computer Science at UEPB, I focus my studies and personal projects on the **Python** and **C** ecosystems (alongside **Java/Spring Boot** integrations), with an emphasis on **REST API and microservices architecture**, development in a **Linux (Fedora)** environment, data read-side caching optimization with **Redis (Cache-Aside)**, observability, **OpenAPI/Swagger** documentation, **CI/CD pipelines (GitHub Actions)**, **containerization (Docker)**, **relational databases (PostgreSQL)**, and software engineering best practices (integrated testing via Pytest, **Application Factory**, and modular architecture). 🧠⚡
 
 🎯 I am actively looking for a **software development internship**, as well as involvement in **university projects**, where I can make a practical impact, apply my knowledge in data architecture, and grow technically alongside experienced teams! 🚀
 
@@ -65,12 +68,15 @@ I am passionate about solving logical problems and building structured, efficien
 
 | Languages & Frameworks / Databases | Infrastructure, DevOps & Version Control |
 | :---: | :---: |
-| **Languages & Frameworks**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,c,flask&theme=light" alt="Languages and Frameworks" /></a> | **Infrastructure & DevOps**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,bash&theme=light" alt="Infrastructure and DevOps" /></a> |
+| **Languages & Frameworks**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,c,flask&theme=light" alt="Linguagens e Frameworks" /> | **Infrastructure & DevOps**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,linux,bash&theme=light" alt="Infrastructure and DevOps" /></a> |
 | **Databases & Caching**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,redis,sqlite&theme=light" alt="Databases and Caching" /></a> | **Tools & Version Control**<br><a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Tools and Version Control" /></a> |
 
-> 💡 **Main focus:** RESTful API Architecture, Cache-Aside (Redis), Observability (ISO 8601 Logs), OpenAPI Documentation (Swagger), OOP, Data Structures, relational modeling (PostgreSQL), Docker, CI/CD, and automated testing (Pytest).
+> 💡 **Main focus:** RESTful API & Microservices Architecture, Cache-Aside (Redis), Observability (ISO 8601 Logs), OpenAPI Documentation (Swagger), OOP, Data Structures, relational modeling (PostgreSQL), Docker, CI/CD, and automated testing (Pytest).
 
 ### 🚀 Featured Projects
+
+*   🚀 **[Rapadura Cósmica - Aerospace Telemetry Platform (NASA Space Apps 2026)](https://github.com/rapadura-cosmica-nasa/rapadura-cosmica-platform)**
+    Distributed biometric monitoring and clinical decision-support platform for astronauts, built during the **NASA Space Apps Challenge 2026**. I served as **Team Owner** and technical lead responsible for the multi-service architecture, end-to-end integration, aerospace-standard **UTC** time synchronization, and infrastructure orchestration using **Git Submodules**, **Docker Compose**, and **Makefile**. The ecosystem integrates a REST gateway in **Java 21 (Spring Boot / H2 JPA)**, a clinical rules analytics engine in **Python 3.12 (Flask)** grounded in NASA (HRP) and CSA research, and a real-time mission control dashboard.
 
 *   🏪 **[Lan House System - REST API (v3.0.0)](https://github.com/MuriloDev07/Projeto-Sistema-LanHouse)**
     Containerized enterprise API built to manage the inventory of a real physical business (*Taciana Variedades*). Refactored using the **Application Factory** pattern with an `app/core/` layer, the project utilizes **PostgreSQL** for persistence and **Redis 8.1.0** as an in-memory NoSQL caching layer following the **Cache-Aside** pattern, reducing average read latency by **48.2%** (empirically benchmarked via ApacheBench). It features a **RBAC** matrix based on HTTP-Only JWT claims, Marshmallow schema validation, observability with **structured ISO 8601 logging**, interactive **OpenAPI/Swagger UI** documentation (Flasgger), and **100% test coverage** for integrated Pytest suites isolated with `flushdb()`. The full ecosystem is orchestrated via **Docker Compose** with native healthchecks and an automated **CI/CD pipeline on GitHub Actions**.
